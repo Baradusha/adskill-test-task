@@ -1,0 +1,25 @@
+.sort-button {
+  position: relative;
+}
+
+.sort-button__content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort-button__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sort-button__icon-img {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.sort-button__icon--asc .sort-button__icon-img {
+  transform: rotate(180deg);
+}

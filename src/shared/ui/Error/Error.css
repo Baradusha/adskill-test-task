@@ -1,0 +1,16 @@
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background-color: #ffebee;
+  border-radius: 8px;
+  border: 1px solid #ffcdd2;
+}
+
+.error__message {
+  color: #c62828;
+  font-size: 14px;
+  margin: 0;
+}
+

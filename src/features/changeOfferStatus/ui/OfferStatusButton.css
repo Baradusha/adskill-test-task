@@ -1,0 +1,83 @@
+.offer-status-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.offer-status-dropdown {
+  position: relative;
+}
+
+.offer-status-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  border-radius: 4px;
+}
+
+.offer-status-button:hover {
+  background-color: #f1f3f4;
+}
+
+.offer-status-button:active {
+  background-color: #e8eaed;
+}
+
+.offer-status-button:focus {
+  outline: none;
+}
+
+.offer-status-button__icon {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.offer-status-dropdown__menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 4px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+  min-width: 180px;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.offer-status-dropdown__item {
+  width: 100%;
+  padding: 10px 16px;
+  text-align: left;
+  background: none;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  font-size: 14px;
+  color: #202124;
+  transition: background-color 0.2s;
+}
+
+.offer-status-dropdown__item:hover {
+  background-color: #f8f9fa;
+}
+
+.offer-status-dropdown__item:focus {
+  outline: none;
+}
+
+.offer-status-dropdown__item--active {
+  background-color: #e8f0fe;
+  font-weight: 600;
+}
+
+.offer-status-dropdown__item:not(:last-child) {
+  border-bottom: 1px solid #e8eaed;
+}

@@ -1,0 +1,56 @@
+.button {
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.button--primary {
+  background-color: #4285f4;
+  color: white;
+}
+
+.button--primary:hover {
+  background-color: #357ae8;
+}
+
+.button--secondary {
+  background-color: #f1f3f4;
+  color: #202124;
+}
+
+.button--secondary:hover {
+  background-color: #e8eaed;
+}
+
+.button--outline {
+  background-color: transparent;
+  border: 1px solid #dadce0;
+  color: #202124;
+}
+
+.button--outline:hover {
+  background-color: #f8f9fa;
+}
+
+.button--small {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.button--medium {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.button--large {
+  padding: 12px 24px;
+  font-size: 16px;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+

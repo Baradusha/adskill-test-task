@@ -1,0 +1,15 @@
+.platform-badge {
+  padding: 10px;
+  border-radius: 50px;
+  border: 1px solid #f3f5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.platform-badge__icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}

@@ -1,0 +1,2 @@
+export { PlatformBadge } from "./PlatformBadge";
+

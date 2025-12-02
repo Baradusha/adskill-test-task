@@ -1,0 +1,129 @@
+.offers-cards {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+@media (max-width: 768px) {
+  .offers-cards {
+    display: flex;
+  }
+}
+
+.offers-card {
+  padding: 16px;
+}
+
+.offers-card__header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.offers-card__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #202124;
+}
+
+.offers-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.offers-card__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offers-card__label {
+  font-size: 14px;
+  color: #5f6368;
+}
+
+.offers-card__value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #202124;
+}
+
+.offers-card__platforms {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.offers-card__platform {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.offers-card__expand {
+  margin-top: 16px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  color: #4285f4;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.offers-card__expand:hover {
+  background-color: #f8f9fa;
+}
+
+.offers-card__details {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e8eaed;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.offers-card__details .offer-details {
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e1e8f1;
+  border-radius: 8px;
+}
+
+.offers-card__details .platform-stats-table {
+  padding: 0;
+  background: transparent;
+  border: none;
+}
+
+.offers-card__details .platform-stats-table__title {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.offers-card__details .table-wrapper {
+  overflow-x: auto;
+}
+
+.offers-card__details .table {
+  min-width: 100%;
+}
+
+.offers-card__details .table th,
+.offers-card__details .table td {
+  padding: 8px 12px;
+  font-size: 12px;
+  white-space: nowrap;
+}

@@ -1,0 +1,51 @@
+.offer-details {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e7e7f5;
+  border-radius: 8px;
+  display: grid;
+  gap: 24px;
+  height: fit-content;
+}
+
+.offer-details__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offer-details__title {
+  font-size: 24px;
+  font-weight: 500;
+  color: #212626;
+}
+
+.offer-details__balance {
+  font-size: 24px;
+  font-weight: 500;
+  color: #1b3ed7;
+}
+
+.offer-details__info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.offer-details__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.offer-details__label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #a8a8c5;
+}
+
+.offer-details__value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #202124;
+}

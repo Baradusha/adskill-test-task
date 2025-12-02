@@ -1,0 +1,26 @@
+.platform-stats-table {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #ffffff;
+  padding: 24px;
+  border: 1px solid #e1e8f1;
+  border-radius: 8px;
+}
+
+.platform-stats-table .table-wrapper {
+  border-radius: 6px;
+  display: block;
+}
+
+.platform-stats-table__title {
+  font-size: 24px;
+  font-weight: 500;
+  color: #212626;
+}
+
+.platform-stats-table__platform {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
